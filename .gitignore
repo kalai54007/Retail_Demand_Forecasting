@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dataset files from the Rossmann Store Sales competition
+train.csv
+test.csv
+store.csv
+seven_day_sales_forecast.csv
